@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>A.K SOLUTIONS LTDA</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            color: #222;
+        }
+        nav {
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background: rgba(0,0,0,0.7);
+            padding: 20px 40px;
+            z-index: 999;
+        }
+        nav a {
+            color: #fff;
+            margin-right: 30px;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 120px 80px;
+            font-size: 26px;
+        }
+
+        h1, h2, h3 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1547394765-185e1e68f34e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1170') center/cover no-repeat;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #fff;
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.6);
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .about-container {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-text {
+            width: 60%;
+        }
+
+        .about-img img {
+            width: 100%;
+            border-radius: 12px;
+        }
+
+        .services-grid, .benefits-grid, .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 40px;
+        }
+
+        .service, .benefit, .process-step {
+            background: #f4f4f4;
+            padding: 30px;
+            border-radius: 12px;
+        }
+
+        /* Contacts full-screen */
+        .contacts {
+            height: 100vh;
+            background: #111;
+            color: #fff;
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 10px;
+            border: none;
+            font-size: 22px;
+        }
+
+        .contact-form button {
+            margin-top: 20px;
+            padding: 20px;
+            font-size: 24px;
+            background: #2c7ef4;
+            color: #fff;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <a href="#home">Início</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contatos">Contatos</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>A.K SOLUTIONS LTDA</h1>
+        <h2>Consultoria Técnica e Suporte de TI que impulsionam a eficiência e a segurança tecnológica da sua empresa. 
+            Desenvolvemos soluções exclusivas, alinhadas às necessidades reais do seu negócio, garantindo estabilidade operacional e crescimento sustentável.</h2>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="sobre">
+    <h2>Quem Somos de Verdade</h2>
+    <div class="about-container">
+        <div class="about-text">
+            <p>A A.K SOLUTIONS LTDA nasceu com o propósito de entregar soluções técnicas e de TI que realmente resolvem problemas, sem burocracia e sem complicações. 
+            Nossa equipe atua analisando profundamente o ambiente tecnológico de cada cliente, oferecendo recomendações precisas e personalizadas. 
+            Trabalhamos com foco em estabilidade, segurança e otimização de processos internos. 
+            Cada projeto é tratado com seriedade, transparência e compromisso com resultados. 
+            Nosso objetivo é ser o braço tecnológico confiável que sua empresa precisa para crescer com consistência e segurança.</p>
+        </div>
+        <div class="about-img">
+            <img src="https://media.istockphoto.com/id/2219635385/photo/smiling-professional-seated-at-a-desk-with-a-laptop-in-an-office.webp?a=1&b=1&s=612x612&w=0&k=20&c=qgm64fuyQbQMktuqOOrvj2TKZQMdEl2WfWmTsJrytO4=" alt="Sobre nós">
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="servicos">
+    <h2>Nossos Serviços Essenciais</h2>
+
+    <div class="services-grid">
+        <div class="service">
+            <h3>Consultoria Técnica Especializada</h3>
+            <p>Analisamos toda a estrutura tecnológica da sua empresa, identificando riscos, falhas e oportunidades de melhoria. 
+            Entregamos um plano estratégico com ações claras para elevar a eficiência operacional. 
+            Nosso foco é criar um ambiente robusto e confiável.</p>
+        </div>
+
+        <div class="service">
+            <h3>Suporte de TI Completo</h3>
+            <p>Oferecemos suporte técnico contínuo para manter todos os sistemas funcionando sem interrupções. 
+            Resolvemos problemas rapidamente e acompanhamos o desempenho da infraestrutura. 
+            Garantimos estabilidade e segurança no dia a dia da sua operação.</p>
+        </div>
+
+        <div class="service">
+            <h3>Infraestrutura & Automação</h3>
+            <p>Implementamos ferramentas e processos que reduzem falhas humanas e aumentam a produtividade. 
+            Modernizamos redes, servidores e rotinas internas. 
+            Criamos ambientes tecnológicos que acompanham a evolução do seu negócio.</p>
+        </div>
+    </div>
+</section>
+
+<!-- BENEFITS -->
+<section id="beneficios">
+    <h2>Por Que Trabalhar Conosco</h2>
+
+    <div class="benefits-grid">
+        <div class="benefit">
+            <h3>Abordagem Personalizada</h3>
+            <p>Cada empresa recebe uma análise profunda e recomendações específicas. Nada de soluções genéricas — entregamos exatamente o que seu ambiente precisa.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>Alta Confiabilidade</h3>
+            <p>Nossa equipe trabalha com rigor técnico e compromisso total com estabilidade e segurança. Você pode contar conosco quando mais precisar.</p>
+        </div>
+
+        <div class="benefit">
+            <h3>Foco em Resultados Reais</h3>
+            <p>Priorizamos ações que trazem impacto direto no desempenho e na proteção da sua infraestrutura tecnológica.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROCESS -->
+<section id="processo">
+    <h2>Como Trabalhamos</h2>
+
+    <div class="process-grid">
+        <div class="process-step">
+            <h3>1. Diagnóstico Detalhado</h3>
+            <p>Analisamos toda a estrutura de TI da empresa, identificando riscos, falhas e necessidades específicas.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>2. Planejamento Estratégico</h3>
+            <p>Desenvolvemos um plano de ação preciso, alinhado aos objetivos e realidade operacional do cliente.</p>
+        </div>
+
+        <div class="process-step">
+            <h3>3. Implementação & Acompanhamento</h3>
+            <p>Executamos as melhorias e monitoramos continuamente para garantir estabilidade e evolução constante.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTS -->
+<section class="contacts" id="contatos">
+    <h2>Entre em Contato Conosco</h2>
+    <p>Queremos entender sua necessidade e oferecer soluções que realmente façam diferença.  
+    Envie-nos uma mensagem e nossa equipe retornará rapidamente com uma orientação clara e objetiva.  
+    Estamos prontos para impulsionar sua empresa com tecnologia de alto nível.</p>
+
+    <p><strong>E-mail:</strong> team@aksolutions.pro<br>
+       <strong>Endereço:</strong> Rua Capitao Pacheco E Chaves 1223 Sala 03, 03126-001 São Paulo</p>
+
+    <div class="contact-form">
+        <input type="text" placeholder="Seu nome">
+        <input type="email" placeholder="Seu e-mail">
+        <textarea rows="5" placeholder="Sua mensagem"></textarea>
+        <button>Enviar Mensagem</button>
+    </div>
+</section>
+
+</body>
+</html>
